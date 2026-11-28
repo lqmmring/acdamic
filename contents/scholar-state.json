@@ -1,7 +1,7 @@
 {
   "profile_id": "qksAJxwAAAAJ",
-  "last_success_at": "2026-11-09T09:45:01.360364+00:00",
-  "fetched_count": 30,
+  "last_success_at": "2026-11-28T10:21:19.544925+00:00",
+  "fetched_count": 31,
   "records": [
     {
       "id": "qksAJxwAAAAJ:4TOpqqG69KYC",
@@ -23,9 +23,9 @@
     },
     {
       "id": "qksAJxwAAAAJ:mVmsd5A6BfQC",
-      "title": "TRACER: Twin-contrastive learning for fine-grained and rare spatial domain identification in spatial transcriptomics",
+      "title": "TRACER: twin-contrastive learning for fine-grained and rare spatial domain identification in spatial transcriptomics",
       "authors": "Q Liu, X Lu, B Song, Q Wei, W Feng, K Guo, J Wang, M Zhou, Y Zhao, ...",
-      "venue": "Bioinformatics, btag805, 2026",
+      "venue": "Bioinformatics 42 (11), btag805, 2026",
       "year": "2026",
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=qksAJxwAAAAJ&citation_for_view=qksAJxwAAAAJ%3AmVmsd5A6BfQC"
@@ -38,6 +38,15 @@
       "year": "2026",
       "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=qksAJxwAAAAJ&citation_for_view=qksAJxwAAAAJ%3AYOwf2qJgpHMC"
+    },
+    {
+      "id": "qksAJxwAAAAJ:9ZlFYXVOiuMC",
+      "title": "SCAN: a cross-species single-cell transcriptome resource for domestic animals—revealing divergent spermatogenesis in avian and mammalian systems",
+      "authors": "Y Li, Q Wei, G Li, R Li, Z Li, X Wang, L Zhang, Y Guo, G Sun, W Li, Z Li, ...",
+      "venue": "Journal of Animal Science and Biotechnology 17 (1), 202, 2026",
+      "year": "2026",
+      "citations": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=qksAJxwAAAAJ&citation_for_view=qksAJxwAAAAJ%3A9ZlFYXVOiuMC"
     },
     {
       "id": "qksAJxwAAAAJ:4DMP91E08xMC",
@@ -81,7 +90,7 @@
       "authors": "L Cui, F Wang, H Li, Q Liu, M Zhou, G Wang",
       "venue": "BMC biology 23 (1), 145, 2025",
       "year": "2025",
-      "citations": 5,
+      "citations": 6,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=qksAJxwAAAAJ&citation_for_view=qksAJxwAAAAJ%3A5nxA0vEk-isC"
     },
     {
@@ -180,7 +189,7 @@
       "authors": "Q Liu, J Wan, G Wang",
       "venue": "Briefings in Bioinformatics 23 (1), bbab416, 2022",
       "year": "2022",
-      "citations": 26,
+      "citations": 28,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=qksAJxwAAAAJ&citation_for_view=qksAJxwAAAAJ%3AW7OEmFMy1HYC"
     },
     {
@@ -198,7 +207,7 @@
       "authors": "X Han, F Zhou, Z Hao, Q Liu, Y Li, Q Qin",
       "venue": "Complexity 2021 (1), 6696064, 2021",
       "year": "2021",
-      "citations": 19,
+      "citations": 20,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=qksAJxwAAAAJ&citation_for_view=qksAJxwAAAAJ%3AzYLM7Y9cAGgC"
     },
     {
